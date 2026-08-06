@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kanji Kioku — A Memory of Characters</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="wrap">
+  <header>
+    <div class="eyebrow">Study Set · Elements &amp; Nature</div>
+    <h1>Kanji <span class="jp">記憶</span></h1>
+    <div class="subtitle">match each character to its meaning</div>
+  </header>
+
+  <div class="ledger">
+    <div class="ledger-item">
+      <span class="ledger-label">Moves</span>
+      <span class="ledger-value" id="moves">0</span>
+    </div>
+    <div class="ledger-item">
+      <span class="ledger-label">Time</span>
+      <span class="ledger-value" id="timer">0:00</span>
+    </div>
+    <div class="ledger-item">
+      <span class="ledger-label">Found</span>
+      <span class="ledger-value"><span id="found">0</span>/8</span>
+    </div>
+    <div class="ledger-item">
+      <span class="ledger-label">Best</span>
+      <span class="ledger-value" id="best">—</span>
+    </div>
+  </div>
+
+  <div class="grid" id="grid"></div>
+
+  <div class="footer-row">
+    <button class="restart" id="restartBtn">Shuffle Characters</button>
+  </div>
+</div>
+
+<div class="win-overlay" id="winOverlay">
+  <div class="win-card">
+    <div class="eyebrow">Set Complete</div>
+    <h2>All Characters Matched</h2>
+    <div class="win-stats" id="winStats"></div>
+    <button class="restart" id="winRestartBtn">Begin New Round</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
